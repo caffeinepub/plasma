@@ -1,0 +1,22 @@
+{
+  "backend/main.mo": "Motoko actor implementing a shoe marketplace with CRUD operations for listings (add, update, delete, query all/by-user), storing shoe data with id, name, price, imageId, and owner principal.",
+  "feature_evidence.json": "Feature evidence report mapping four implemented features (home page, catalogue, contact page, visual theme) to their corresponding frontend files, components, and test IDs with high confidence ratings.",
+  "frontend-file-summaries.txt": "JSON document containing one-sentence summaries of all frontend source files including pages, components, hooks, and configuration files.",
+  "frontend/index.css": "Tailwind CSS configuration with custom OKLCH color variables for light/dark themes using a neutral grayscale palette with accent colors for charts and UI components.",
+  "frontend/index.html": "HTML entry point with root div and script tag loading the React application from main.tsx.",
+  "frontend/src/App.tsx": "Root application component configuring TanStack Router with three routes (home, catalogue, contact) nested under a Layout component.",
+  "frontend/src/components/Footer.tsx": "Footer component displaying brand info, quick navigation links, contact section, copyright notice, and caffeine.ai attribution with UTM tracking.",
+  "frontend/src/components/Layout.tsx": "Layout wrapper providing consistent page structure with Navigation header, main content area with Outlet for route rendering, and Footer.",
+  "frontend/src/components/Navigation.tsx": "Responsive navigation header with Plasma branding, desktop/mobile menu toggle, and active route highlighting using display font and accent styling.",
+  "frontend/src/components/ProductCard.tsx": "Product card component displaying shoe listing with image (mapped from imageId), name, ID, price, and hover effects using brutal shadow styling.",
+  "frontend/src/hooks/useActor.ts": "React hook managing backend actor creation with Internet Identity authentication, returning authenticated or anonymous actor and invalidating dependent queries on identity changes.",
+  "frontend/src/hooks/useInternetIdentity.ts": "React hook and provider for Internet Identity authentication on ICP, managing login state, identity persistence, and delegation validation with configurable AuthClient options.",
+  "frontend/src/hooks/useQueries.ts": "React Query hook that fetches all shoe listings from the backend actor, enabled only when the actor is available and not fetching.",
+  "frontend/src/index.css": "Tailwind CSS configuration with custom design tokens defining a modern shoe brand aesthetic using earth tones, terracotta primary colors, and Bebas Neue/Inter font families for both light and dark modes.",
+  "frontend/src/main.tsx": "Application entry point that renders the root component wrapped with QueryClientProvider for React Query and InternetIdentityProvider for ICP authentication.",
+  "frontend/src/pages/Catalogue.tsx": "Product catalogue page that displays shoe listings in a responsive grid with loading, error, and empty states using the useShoeListings hook.",
+  "frontend/src/pages/Contact.tsx": "Contact page displaying company contact information (email, phone, address, hours) and company details in a two-column card layout.",
+  "frontend/src/pages/Home.tsx": "Landing page with hero section featuring collection banner, call-to-action buttons, and features section highlighting product benefits with icons.",
+  "frontend/tailwind.config.js": "Tailwind configuration extending the default theme with custom fonts (Bebas Neue, Inter), OKLCH color system, brutal shadow styles, and custom animations for the shoe brand design system.",
+  "project_state.json": "Project state file for Plasma shoe company website with multi-page structure (home, catalogue, details/contact). Tracks completed features for branding, product display, and visual theming, plus a pending backend feature for product management."
+}

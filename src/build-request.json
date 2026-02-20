@@ -1,0 +1,122 @@
+{
+  "kind": "build_request",
+  "title": "Create Plasma shoe company website with home, catalogue, and contact pages",
+  "projectName": "Plasma Shoes",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "text": "Create a home page for the Plasma shoe company website with branding and navigation to other pages",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "I want yo to create a website fir a shoe company named plasma",
+          "i dont want much just a home page"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Home page displays the Plasma brand name prominently",
+        "Navigation menu links to home, catalogue, and contact pages",
+        "Page has a professional, visually appealing layout"
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "text": "Create a catalogue page that displays shoe products with images and allows scrolling through collections",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "a catalogue page on which i can put shoe pictures and scroll through the collections"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Catalogue page displays multiple shoe products in a grid or list layout",
+        "Each product shows a shoe image",
+        "Page supports scrolling to view all products in the collection",
+        "Layout is responsive and works on different screen sizes"
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "text": "Implement backend functionality to add and manage shoe products with images",
+      "target": "backend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "i want you to make it so that i can add a few articles aka the products"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Backend stores shoe product data including name, description, and image URL",
+        "API endpoint exists to add new shoe products",
+        "API endpoint exists to retrieve all shoe products for display on catalogue page",
+        "Product data persists across canister upgrades"
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "text": "Create a details and contact information page",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "i want you to make a third page of details and contact information"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Page displays company details and contact information",
+        "Contact information includes relevant fields such as email, phone, or address",
+        "Page is accessible from the main navigation menu",
+        "Layout is clean and easy to read"
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "text": "Apply a creative, cohesive visual theme with distinctive typography, colors, and layout that suits a modern shoe company brand, maintaining consistency across all pages",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "All pages use a consistent color palette that avoids generic blue and purple combinations",
+        "Typography choices reflect a modern, fashion-forward aesthetic appropriate for a shoe company",
+        "Layout and spacing create a premium, professional feel",
+        "Visual theme is coherent across home, catalogue, and contact pages"
+      ]
+    }
+  ],
+  "constraints": [
+    "Use only Motoko for backend logic",
+    "Use React with TypeScript and Tailwind CSS for frontend",
+    "Maintain single-actor architecture in backend"
+  ],
+  "nonGoals": [
+    "E-commerce checkout functionality",
+    "User authentication or accounts",
+    "Shopping cart features",
+    "Payment processing",
+    "Product reviews or ratings",
+    "Search or filtering functionality"
+  ],
+  "imageRequirements": {
+    "required": [
+      "Modern minimalist hero banner showing athletic shoes on clean background (hero-banner.dim_1200x400.png)",
+      "Sample product shoe image - sleek running shoe on white background (product-shoe-1.dim_400x400.png)",
+      "Sample product shoe image - casual sneaker on white background (product-shoe-2.dim_400x400.png)",
+      "Sample product shoe image - high-top basketball shoe on white background (product-shoe-3.dim_400x400.png)"
+    ],
+    "edits": []
+  }
+}

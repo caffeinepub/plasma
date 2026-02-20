@@ -1,0 +1,13 @@
+{
+  "frontend/src/index.css": "Global styles with custom OKLCH color system using earth tones (terracotta, sand, charcoal) and Bebas Neue display font for a bold, modern shoe brand aesthetic.",
+  "frontend/tailwind.config.js": "Tailwind configuration extended with custom fonts (Bebas Neue, Inter), brutal shadow utilities, and slide-in animation for modern design system.",
+  "frontend/src/App.tsx": "Main application component configuring TanStack Router with three routes (home, catalogue, contact) wrapped in Layout component.",
+  "frontend/src/components/Layout.tsx": "Layout wrapper component that provides consistent structure with Navigation header, main content area with Outlet, and Footer across all pages.",
+  "frontend/src/components/Navigation.tsx": "Responsive navigation header with Plasma branding, desktop/mobile menu, and active route highlighting using bold typography and accent borders.",
+  "frontend/src/components/Footer.tsx": "Footer component with brand info, quick links, contact section, and attribution to caffeine.ai with UTM tracking.",
+  "frontend/src/pages/Home.tsx": "Home page featuring hero section with banner image, brand messaging, feature cards highlighting performance/durability/style, and CTA section.",
+  "frontend/src/pages/Catalogue.tsx": "Catalogue page that fetches and displays shoe listings from backend in responsive grid with loading, error, and empty states.",
+  "frontend/src/pages/Contact.tsx": "Contact page displaying company information including email, phone, address, hours, company details, and social media links in card layout.",
+  "frontend/src/components/ProductCard.tsx": "Reusable product card component displaying shoe image, name, ID, and price with hover effects and brutal shadow styling.",
+  "frontend/src/hooks/useQueries.ts": "Custom React Query hook that fetches all shoe listings from backend using the getAllListings method."
+}
